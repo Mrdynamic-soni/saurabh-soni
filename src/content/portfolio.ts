@@ -21,7 +21,7 @@ export const links = {
   /** Viewer page that renders the PDF inline with a download action. */
   resume: "/resume",
   /** The PDF itself, served same-origin from public/ — no third-party redirect. */
-  resumeFile: "/resume/saurabh-soni-resume.pdf",
+  resumeFile: "/resume/Saurabh_Soni.pdf",
 } as const;
 
 export const nav = [
@@ -134,7 +134,15 @@ export const experience: Experience[] = [
       "Designed Hybrid Licensing to support multiple product subscriptions within a single license, simplifying licensing for customers with diverse product portfolios.",
       "Recognized with the Rising Star of the Year and Best Performer of the Quarter awards.",
     ],
-    stack: ["Python", "Flask", "MySQL", "REST APIs", "AWS", "JavaScript", "Linux"],
+    stack: [
+      "Python",
+      "Flask",
+      "MySQL",
+      "REST APIs",
+      "AWS",
+      "JavaScript",
+      "Linux",
+    ],
   },
   {
     company: "Zoca / TimelyAI",

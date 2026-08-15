@@ -1,20 +1,21 @@
-import { MetadataRoute } from 'next'
- 
+import type { MetadataRoute } from "next";
+import { site } from "@/content/portfolio";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://saurabh.vercel.app'
-  
+  const lastModified = new Date();
+
   return [
     {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
+      url: site.url,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 1,
     },
     {
-      url: `${baseUrl}/hireme`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
+      url: `${site.url}/resume`,
+      lastModified,
+      changeFrequency: "monthly",
       priority: 0.8,
     },
-  ]
+  ];
 }

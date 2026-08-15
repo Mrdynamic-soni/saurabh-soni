@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  images: {
-    domains: ["avatars.githubusercontent.com", "i.ibb.co"],
+  reactStrictMode: true,
+  poweredByHeader: false,
+  // All imagery is local and statically imported, so no remote patterns are needed.
+  experimental: {
+    optimizePackageImports: ["react-icons"],
   },
 };
 

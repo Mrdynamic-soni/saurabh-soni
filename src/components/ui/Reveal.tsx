@@ -30,10 +30,11 @@ export default function Reveal({
     const node = ref.current;
     if (!node) return;
 
-    // Already in view on load (or no IO support): show immediately.
+    // No IntersectionObserver support: show on the next frame rather than
+    // synchronously, so the effect never triggers a cascading render.
     if (typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
+      const frame = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(frame);
     }
 
     const observer = new IntersectionObserver(
